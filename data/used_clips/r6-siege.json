@@ -8410,5 +8410,61 @@
     "_source": "twitch",
     "_velocity": 4.334102544350026,
     "used_at": "2026-12-11T10:46:44.788784+00:00"
+  },
+  {
+    "id": "CarefulSpineyLapwingPraiseIt-KGhOHEok1mPdgoe4",
+    "title": "\ud83d\udd25MINGO ONE TAP\ud83d\udd25",
+    "url": "https://www.twitch.tv/mingo/clip/CarefulSpineyLapwingPraiseIt-KGhOHEok1mPdgoe4",
+    "view_count": 1562,
+    "duration": 30,
+    "broadcaster_name": "Mingo",
+    "created_at": "2026-11-27T21:59:30Z",
+    "_game": "Rainbow Six Siege",
+    "_game_slug": "r6-siege",
+    "_source": "twitch",
+    "_velocity": 94.47954337549908,
+    "used_at": "2026-12-14T10:46:46.427402+00:00"
+  },
+  {
+    "id": "PeppyBlightedAlbatrossUncleNox-HmFI4E0cZBJMlzaG",
+    "title": "Duck Clutch",
+    "url": "https://www.twitch.tv/rainbow6bravo/clip/PeppyBlightedAlbatrossUncleNox-HmFI4E0cZBJMlzaG",
+    "view_count": 449,
+    "duration": 41,
+    "broadcaster_name": "Rainbow6Bravo",
+    "created_at": "2026-11-29T08:30:28Z",
+    "_game": "Rainbow Six Siege",
+    "_game_slug": "r6-siege",
+    "_source": "twitch",
+    "_velocity": 29.745902692123597,
+    "used_at": "2026-12-14T10:46:46.427402+00:00"
+  },
+  {
+    "id": "NaiveWrongDillRlyTho-UoU3qC8ZN7X7ttvk",
+    "title": "holy one tap",
+    "url": "https://www.twitch.tv/jensenjet4/clip/NaiveWrongDillRlyTho-UoU3qC8ZN7X7ttvk",
+    "view_count": 136,
+    "duration": 26.1,
+    "broadcaster_name": "jensenjet4",
+    "created_at": "2026-11-27T07:17:43Z",
+    "_game": "Rainbow Six Siege",
+    "_game_slug": "r6-siege",
+    "_source": "twitch",
+    "_velocity": 7.932320072988464,
+    "used_at": "2026-12-14T10:46:46.427402+00:00"
+  },
+  {
+    "id": "JoyousFrailPangolinPMSTwin-k7HkWhK-G2jFZegz",
+    "title": "1v2 clutch",
+    "url": "https://www.twitch.tv/franklin/clip/JoyousFrailPangolinPMSTwin-k7HkWhK-G2jFZegz",
+    "view_count": 109,
+    "duration": 36,
+    "broadcaster_name": "Franklin",
+    "created_at": "2026-11-28T21:42:53Z",
+    "_game": "Rainbow Six Siege",
+    "_game_slug": "r6-siege",
+    "_source": "twitch",
+    "_velocity": 7.012243430548578,
+    "used_at": "2026-12-14T10:46:46.427402+00:00"
   }
 ]
